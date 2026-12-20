@@ -83,6 +83,7 @@
 - [刘悦的技术博客](https://space.bilibili.com/3031494)：语音合成领域非常活跃的大佬，经常在一两天之内部署并测试一些开源项目，提供一些第三方的测试效果展示，视频更新频率离谱的高。
 - [风信子的猫Redamancy](https://space.bilibili.com/241286257)：数字人对话系统 Linly-Talker。
 - [浪子之心科技](https://space.bilibili.com/431556168)：数字人，AIGC开源项目介绍。
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ### AIGC区：
 - [秋葉aaaki](https://space.bilibili.com/12566101)：AI绘图界的喂饭区UP主，狠狠关注！
